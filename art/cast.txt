@@ -1,0 +1,76 @@
+Tree frog|frog|83d935
+Alligator|gator|43ae58
+Snowy egret|bird|fff7da|tuft
+Turtle|turtle|98c745
+River otter|bear|a85a32
+Duckling|bird|ffca20|tuft
+Manatee|seal|749da6
+Raccoon|bear|8190a4|mask
+Flamingo|bird|ff7187|tuft
+Barred owl|owl|ad7249
+Marsh rabbit|bunny|ce885a
+Black bear|bear|35334a|honey
+Blue heron|bird|6eabe2|tuft
+Ladybug|bug|e74135
+Fox squirrel|fox|e08530|tail
+Bumblebee|bug|ffbf0c|stripe
+Florida panther|cat|dc953f
+Roseate spoonbill|bird|ff98bc|crown
+Firefly queen|bug|77dc6d|crown
+Snow pal|snow|fffafa|beanie
+Gingerbread|cookie|cb7136
+Reindeer|deer|bd6630
+Penguin|penguin|253355
+Polar bear|bear|fffaf0|scarf
+Elf|elf|ffbd82|beanie
+Arctic hare|bunny|fff6f1|scarf
+Cardinal|bird|eb3234|tuft
+Cocoa bear|bear|99512c|beanie
+Snowy owl|owl|fff8de|crown
+Peppermint pup|dog|f6d19b|scarf
+Nutcracker|elf|af632c|guard
+Winter fox|fox|f07526|scarf
+Mistletoe moose|deer|6d3927|holly
+Sugar mouse|mouse|c993bb|bow
+Christmas kitten|cat|ed9c55|beanie
+Santa|santa|ffbf8e|beanie
+Plum fairy|elf|ffb18e|fairy
+North Star|star|ffcd2a|crown
+Clownfish|fish|ff8119|stripe
+Sea turtle|turtle|4bd4a8
+Octopus|octo|9f52cf
+Blue tang|fish|2760ea|mask
+Hermit crab|crab|fa6238
+Pufferfish|fish|f6b72e|spike
+Jellyfish|jelly|ff7dc6
+Dolphin|seal|58b9e0|fin
+Sea star|star|ff8654
+Manta ray|ray|348ba4
+Walrus|seal|ae735b|tusk
+Sea bunny|bunny|fff4db|spots
+Reef shark|fish|7898b7|fin
+Coconut octopus|octo|c46938|spots
+Harbor seal|seal|b2c2d4|spots
+Blue crab|crab|4dabe7
+Orca|seal|26314b|fin
+Narwhal|seal|8c87f7|horn
+Pearl mermaid|elf|c97d56|crown
+Astro cat|cat|fe922e|suit
+Rover|bot|f5f6fc
+Moon sprout|alien|87e94c
+Nova pup|dog|ac6536|suit
+Comet|star|ffba28
+Orbit owl|owl|977deb|suit
+Mars mouse|mouse|f67767|suit
+Galaxy squid|jelly|5850cc|spots
+Rocket rabbit|bunny|7fd2fb|suit
+Lunar bear|bear|92a1c9|suit
+Saturn|planet|e69a47|ring
+Stardust fox|fox|fc5b87|suit
+Cosmo bot|bot|ffb214|stripe
+Meteor dragon|gator|8f65e6|spike
+Nebula puff|alien|f07ede|spots
+Little Earth|planet|3185da|earth
+Pluto penguin|penguin|3a356c|suit
+Solar lion|lion|ffaa32|suit
+Galaxy unicorn|deer|ffc0ef|horn

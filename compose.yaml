@@ -1,0 +1,14 @@
+name: quiet-critters
+services:
+  web:
+    build: .
+    image: quiet-critters:latest
+    ports:
+      - "127.0.0.1:${QUIET_CRITTERS_PORT:-8097}:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

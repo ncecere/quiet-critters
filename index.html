@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Quiet Critters • Classroom noise monitor</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <div id="scene"></div>
+    <div id="sky" aria-hidden="true"><div id="weather"></div></div>
+    <header>
+      <button id="theme">
+        <img alt="" id="thumbnail" /><span></span
+        ><i data-lucide="chevron-down"></i>
+      </button>
+      <div class="tools">
+        <button id="collection" aria-label="My collection">
+          <i data-lucide="book-open"></i><span>Collection</span>
+        </button>
+        <button
+          id="settings"
+          title="Teacher settings"
+          aria-label="Teacher settings"
+        >
+          <i data-lucide="settings"></i>
+        </button>
+        <button id="full" title="Full screen" aria-label="Full screen">
+          <i data-lucide="maximize"></i>
+        </button>
+      </div>
+    </header>
+    <div class="sr" id="announce" role="status"></div>
+    <main>
+      <section id="home">
+        <div class="intro">
+          <h1 aria-label="Quiet Critters">
+            <span>Quiet</span> <span>Critters</span>
+          </h1>
+          <p>Stay quiet and watch your friends appear!</p>
+        </div>
+        <button id="mascot" aria-label="Say hello to the friends">
+          <img id="crew" alt="" /></button
+        ><button id="preview"><i data-lucide="play"></i>Preview</button>
+        <div class="action">
+          <button id="start">
+            <i data-lucide="mic"></i><span>Start listening</span>
+          </button>
+          <p><i data-lucide="shield-check"></i>Audio stays on this device</p>
+        </div>
+      </section>
+      <section id="session" hidden>
+        <div id="progress">
+          <h2 aria-live="polite"></h2>
+        </div>
+        <canvas id="habitat" aria-hidden="true"></canvas>
+        <div id="friends" class="sr"></div>
+        <div id="controls">
+          <button id="next" hidden>Next</button><button id="pause"></button
+          ><button id="end"><i data-lucide="square"></i>End</button>
+        </div>
+      </section>
+    </main>
+    <button id="help" title="How to play" aria-label="How to play">
+      <i data-lucide="circle-help"></i>
+    </button>
+    <dialog aria-labelledby="heading">
+      <button id="close" aria-label="Close"><i data-lucide="x"></i></button>
+      <article></article>
+    </dialog>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

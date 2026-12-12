@@ -1,0 +1,9 @@
+**
+!package.json
+!package-lock.json
+!*.js
+!cast.json
+!index.html
+!style.css
+!public/
+!public/**
